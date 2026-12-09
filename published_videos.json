@@ -4379,5 +4379,27 @@
         "platform": "instagram"
       }
     ]
+  },
+  {
+    "filename": "Business_owners_comparing_AI_rec\u2026_20261001070254.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1365270799997392",
+        "error": "{\"error\":{\"message\":\"For security reasons, your account has limited access to the site for a few days. If you have any questions, please contact our Help Center.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AetK013DJxr4f_AOETAajVsvqebqvfWYVy0bwhQ14fW0md5J40As0GtGjvuTq6Q2xpGGiJ1YW3GZq_56WAMPOU7Fqsbw0DjIhh6XoZsyIKjV8nWb_FIKfQte-GPNXTVairWREofocecXSLalpKinX-n32Gr0RCxDQMgsQpbeifZSrpfUHKKukWG3gzJIaMsjVNGvg7Z5mMKoi9WMwwmas-8JDtdUY_8TYxX09HQgriI1Oj_tcD0yocm0yihNz2hUuu68brEKgq163Ua5HBLm9crWpNmEJXK058FooEKey9r3N3xUpkmyYEDFE06azFBZkLxuZpmD3KtUrPDNiHNwSMXOwf_F3BZZqIpnU3DASONjTMhpSmCHFhbHBxAklrtct3-uo28FEPCPPvhld1_yTad3EuqJ2tbYIp0xIA7JfcEer65GcZKgxsnAFKoui4GEPs9UKc5DxXkYyC7AtSa_N49QLlP1z2ezJeSfuuxJPt6sko4WbN8jxZwnLKmBFhmjpkdv2DSUWVhiYYpsKoBH27_qM8uDIcvBKv9ejfpaI4AyVO_QRYRJu0IrA-WpEI9VYQvWelUCDqXOiQjOnuJVZBS1pSWGTNPjrKcPzGI3HD4gM7YosazaJVgvsURbUoYsXTaqxmVGjm08GjKo-tUv2VcCcrScFTp9ltcV1olIIIGod-GFO-l2ue8\",\"help_center_id\":0,\"is_silent\":false},\"error_subcode\":1404112,\"error_user_msg\":\"\",\"fbtrace_id\":\"APST7e0DP2y47EaA0Q-tTAg\"}}",
+        "page_name": "Recepzo"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1365270799997392",
+        "page_name": "Recepzo"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      }
+    ]
   }
 ]
