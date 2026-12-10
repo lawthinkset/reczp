@@ -4423,5 +4423,27 @@
         "platform": "instagram"
       }
     ]
+  },
+  {
+    "filename": "AI_answers_ringing_business_phone_20261001065035.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1365270799997392",
+        "error": "{\"error\":{\"message\":\"For security reasons, your account has limited access to the site for a few days. If you have any questions, please contact our Help Center.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AetlONfFGAT_nrujZz2f5Gk-DDTZrNbDUqYAjOUtKTEefx5ZxCfbkoeasILqYEdGKJ81cSofn_yJYDmVU4AzxiQENdKtlSyHjSJUCOFsAsrMMw_TeRpnUaHdXOoUjuGLs9AOJmDnbWlsHXFEYejJfT80Td60y5h_knlkKT223BgkabcKHWK6l1VkGLyY_BDQ5XzTj3D-CQq4oR7sXHNmbzYyZpOdmdaRDu9eFleXKVKPMX2xTxY6Qgt7MbvA2UVIzwmmvADQI4q-RObqwVPwnS0b-oiL0BdBF6k4YBHBYsiFOP-q7hv9EyJbGbbKdRRw96YjML3jadB1YiykYsOrDXQPkUBlpkX5ki3icDeQrWSWvmTNfqA1VTWFPsBRYtUfK1l-kERo1HOqMNrTzOfaqXmtMOekCCQD7es5i1WbVSpFVQZhfvQdFFuvlrCCgBkmKCDPKWXUDMA4ii0Z3JZPZJ420-ke-Gxui9HIXCfZPmWAQewHGSzCNX18omiLT1yYSmNDJb5oIh3-R0AAjYmAeL9-LPEYbIVXHpJSgmBX2SCgwuMoHJ_eJZAoDCJfI78awlbOgpZAZRDf7XfylzDtRz2rNgWQAmmjX-HIPu6UFFI5LOyQ12PxqhKk4PFYVzcJxFPj-JzBPDevSZ5Pywi8HiYpCI-WrsqQkm0Ly-KDhHPdxbO_u8IxqU4\",\"help_center_id\":0,\"is_silent\":false},\"error_subcode\":1404112,\"error_user_msg\":\"\",\"fbtrace_id\":\"ARcma5QOEYZ3AxLxbmYjBQV\"}}",
+        "page_name": "Recepzo"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1365270799997392",
+        "page_name": "Recepzo"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      }
+    ]
   }
 ]
