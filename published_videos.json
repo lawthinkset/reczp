@@ -4401,5 +4401,27 @@
         "platform": "instagram"
       }
     ]
+  },
+  {
+    "filename": "AI_answers_restaurant_owner_phone_20261001065511.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1365270799997392",
+        "error": "{\"error\":{\"message\":\"For security reasons, your account has limited access to the site for a few days. If you have any questions, please contact our Help Center.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AesX1WP70ycpErW096UFB0d-monBdaKVTvFq9nHJmXYLCjduRnBy968SeqkyRKshztqAZ4V67XSAtQR8crK4mEYbIjcT9YOPnTi47GEBfE8SRjcVxOdn72osTFHulme-IDJJuaU_FgaUxc5tt5Um8lobG8UYDvGwRJsgY7t2NLSZt9vsImdApyNV4UXzgG5-sWZ0QGudTuOqqCuIUkTdNSli6IZJ9nvFngWUHSC7vSzLPLtg7tCdEuwhUGc44wXVaB9y8ibnlXp2PMd5mbqgaEKglPWMXfswDrcQf55b2XkpAYT1kpGJBIWCKQggXZ99XD23GnoqvX1Nhtl_8_Xua5oQZgThf52yDVcwjkQlYDkg9dikrAo9zrxZnPHmsJXlVdcUkOKGm6Vh0Iq703ZkS_thHki-ySO7yBA5mVREO7UHxGExC0nzRfFtjlb1zXkD7MeO8Cl84e5ufk3yqIavD-MZQtl-n8RJz2XULNHON9s2itU5PRh-k0T19zPCxn7sfijLZhJ3atZtzdY-Jm34WD75uZv3zVdkEn2erWgJCBmYvfT7_9V4lILzn3ROXHnXw5lhPcrycgYGGH7xg78ca_IDn7mNvDzAUl4zxdPx_rSTL_gD34r6EKkI9vrxiCyC7jUt7Od0QC-v7hihj6xnWbYvsEIqYTyISuTLt0fGiGV5OPyiBhgnUtU\",\"help_center_id\":0,\"is_silent\":false},\"error_subcode\":1404112,\"error_user_msg\":\"\",\"fbtrace_id\":\"AaHN_tfw2-kgkGNAF24llrv\"}}",
+        "page_name": "Recepzo"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1365270799997392",
+        "page_name": "Recepzo"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      }
+    ]
   }
 ]
