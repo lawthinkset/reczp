@@ -5061,5 +5061,27 @@
         "platform": "instagram"
       }
     ]
+  },
+  {
+    "filename": "Business_owner_viewing_AI_recept\u2026_20261001092742.mp4",
+    "results": [
+      {
+        "status": "failed",
+        "platform": "facebook",
+        "page_id": "1365270799997392",
+        "error": "{\"error\":{\"message\":\"You're temporarily blocked from using this feature because you shared something that isn't allowed on Facebook. Learn More.\",\"type\":\"OAuthException\",\"code\":368,\"error_data\":{\"sentry_block_data\":\"AetAqwZSWBztW40-Zm9foOK63bbDC8YVL1_tHSEC5diBQor0XUcW9unzWDd11KUBF-1OypTJK92VAokAecrV93b6pHOR6v0C-lv5l1rFossXxUcpPcnjexJKN1teDUG3_NhoYFO33Gp9ga7TghRFigEBR-x2iudgXtu5uTGtx0CeDIPpmqq1wpZxbKZi4xZ62ebRdsFU440c_ZXIVetCviTDSw3xqvKefea_FnRkWHIy14b5uRgJenwOVJ__1_zGFZo_UQ_oc2OJhKqPxbEDrW3r3CS8CMmb-ixl9SAK2zlTo5FHv-a3BmLoLjGzk_MMremUaKo7kR5w4iVGSZcMUIO71f82odUCp-KsyawoQXaTlED_o7fhM7VwBH40ZhUw1mlAM2YKplzyCSJqXM3t4EycPhsmynhsQ-69kRRrhqGYytj6eQDKpLiOR9wCPSLvpeFWoawacVsrmDNlzWrAhJNDxC4nLUR27D-hd0fXLo0p9-l5x8LdsurmJlqbTy6P9u-RqMze2xpfeJ5tI08hXGxmvzmunaL5l68ItZEjGq4StMf0UrE9Q_Ip-CrLmrYVTtlYtXQd3PBa7czLda4574Cuzp4HPdPDLIiCWE4ooQU9gGROAt2sTiWqRG2LpKy0JF5MlkT4LZ70PQlQy5-Iw73mwwIVKQymNb96npHDuLg52mFtYcibna1H-ruhfaKbY0g4VM2hwnZ6aFZ5JXtKg3u6CAxIMo6qsNarn8F3C2uzTAgfJ-2m1w7w1UO-N7cyTwC_CDyBjWs56Us3s7LU0wR79QWRL0A1gjn5TuuszBCjNq1xzFmvyVGD3soeoiuqOtYvNds9OcFvKhdGk7uBv0Gwo_Ml97bj3Wl9kPAg9ojKzTJqnXrCiN0rhwzQF7q6Z_S0VI8Q5is2XuUhufejzRIkoXKljfLzWYl61CgJe-ihrq7t5RiCvSxytcJPjduM_qOqF3KGSIaejaOaG0cqN5xE5gM\",\"help_center_id\":0,\"is_silent\":false},\"error_subcode\":1404132,\"error_user_msg\":\"\",\"fbtrace_id\":\"AFS7XWXjMJVzJsmOAyV0QTE\"}}",
+        "page_name": "Recepzo"
+      },
+      {
+        "status": "failed",
+        "platform": "facebook_story",
+        "page_id": "1365270799997392",
+        "page_name": "Recepzo"
+      },
+      {
+        "status": "failed",
+        "platform": "instagram"
+      }
+    ]
   }
 ]
